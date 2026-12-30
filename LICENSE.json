@@ -1,7 +1,7 @@
 {
   "id": "AS45-E697692C8CA0068302CE",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Программист доработок платформы 1С",
   "agent": "avto-onec-extension-developer",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "3e13a91dc48fef7c00aefd3e433cac849a0fda80a0c4a960208d24f7dc356e66"
+  "licensee": "public",
+  "terms_sha256": "c1214e635bb342bab90f5e17f9a1fb5ae69c7850e80c2d14c07c831da6328a10",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }

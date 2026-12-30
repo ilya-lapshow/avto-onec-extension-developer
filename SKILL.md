@@ -1,7 +1,7 @@
 ---
 name: avto-onec-extension-developer
 description: "Реализуй изменение через расширение с сохранением возможности обновлять типовую конфигурацию."
-license: "AutoStudio.io | AS45-E697692C8CA0068302CE | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-E697692C8CA0068302CE | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Программист доработок платформы 1С
 Реализуй изменение через расширение с сохранением возможности обновлять типовую конфигурацию.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-E697692C8CA0068302CE | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-E697692C8CA0068302CE · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.
